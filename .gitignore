@@ -1,0 +1,23 @@
+# private
+android/signing.keystore
+android/signing.pass
+
+# built files (downloads are on the Releases page)
+*.exe
+*.apk
+*.idsig
+release/
+
+# made while playing or testing
+windows/highscore*.txt
+windows/demo*.png
+
+# original downloads, not needed to build or run
+assets/
+
+# working pictures
+zombie_before_after.png
+zombies_new.png
+
+__pycache__/
+*.pyc
